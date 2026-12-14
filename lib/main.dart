@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import 'screens/details.dart';
 import 'screens/home.dart';
 
-// Тука внеси го твојот број на индекс.
 const String brojNaIndeks = '231016';
 
 void main() {
